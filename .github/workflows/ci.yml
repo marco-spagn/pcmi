@@ -307,7 +307,7 @@ jobs:
       # readers immediately see whether coverage passed or failed.
       - name: Comment coverage on PR
         if: ${{ always() && hashFiles('coverage-summary.md') != '' && steps.cov_pr.outputs.number != '' && steps.cov_pr.outputs.skip != 'true' }}
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: pcmi-coverage
           number: ${{ steps.cov_pr.outputs.number }}
